@@ -1,0 +1,67 @@
+.fleets {
+  background-color: #ffffff;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.fleets h2 {
+  font-size: 2.5rem;
+  color: #000000;
+  margin-bottom: 1rem;
+}
+
+.fleets p {
+  font-size: 1.2rem;
+  color: #000000;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Fleet cards container */
+.fleet-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Individual fleet card */
+.fleet-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.fleet-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(212, 175, 55, 0.4);
+}
+
+.fleet-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.fleet-card h3 {
+  color: #000000;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fleet-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .fleet-card {
+    width: 80%;
+  }
+}

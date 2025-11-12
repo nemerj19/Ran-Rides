@@ -1,0 +1,49 @@
+.clients {
+  background-color: #e7dfdf;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.clients h2 {
+  font-size: 2.5rem;
+  color: #000000;
+  margin-bottom: 1rem;
+}
+
+.clients p {
+  font-size: 1.2rem;
+  color: #000000;
+  margin-bottom: 50px;
+}
+
+/* Logos container */
+.client-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.client-logos img {
+  max-width: 150px;
+  opacity: 0.8;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.client-logos img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .client-logos {
+    gap: 20px;
+  }
+
+  .client-logos img {
+    max-width: 120px;
+  }
+}
