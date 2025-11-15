@@ -3,6 +3,8 @@ import "./Fleets.css";
 import tahoe from "../assets/tahoe.png";
 import mercedes from "../assets/mercedes.png";
 import bmw from "../assets/bmw.png";
+import lexus from "../assets/lexus.png";
+import range from "../assets/range.png";
 
 const Fleets = () => {
   return (
@@ -24,6 +26,14 @@ const Fleets = () => {
         <div className="fleet-card">
           <img src={bmw} alt="BMW 7 Series" />
           <h3>BMW Series</h3>
+        </div>
+        <div className="fleet-card">
+          <img src={lexus} alt="Lexus" />
+          <h3>Lexus Sedan</h3>
+        </div>
+        <div className="fleet-card">
+          <img src={range} alt="Range Rover 2025" />
+          <h3>Range Rover</h3>
         </div>
       </div>
     </div>

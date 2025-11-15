@@ -21,7 +21,7 @@ const Contact = () => {
         <div className="contact-info">
           <p>Phone: +966 59 8828 999</p>
           <p>Email: info@ranrides.com</p>
-          <p>Location: Riyadh, Saudi Arabia</p>
+          <p>Location: Hay Al Sulay, 11711, Riyadh, Saudi Arabia</p>
         </div>
       </div>
     </div>
